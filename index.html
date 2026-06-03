@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Veronica maina </title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+        <style>
+            /* page reset */
+            *{
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+            /* slider container */
+    .slider{
+        width: 100%;
+        max-width: 1200px;/*limit max width for large screens*/
+        height: 70vh;/*full screen height*/
+        overflow: hidden;
+        margin: auto;
+        position: relative;
+    }
+    /* image row */
+    .slider figure {
+        display: flex;
+        width: 500%;/*since we have 5 images, we need to double the width for smooth animation*/
+        height: 100%;
+        margin: 0;
+        animation: slider 25s infinite;
+    }
+    /* img*/
+    .slider figure img{
+        width: 20%;/*5 images in a row*/
+        height: 100%;
+        object-fit: contain;
+        flex-shrink: 0;/*prevent shrinking when animating*/
+    }
+    /*animation*/
+    @keyframes slider{
+        0%{transform: translateX(0);}
+        20%{transform: translateX(0);}
+        25%{transform: translateX(-20%);}
+        45%{transform: translateX(-20%);}
+        50%{transform: translateX(-40%);}
+        70%{transform: translateX(-40%);}
+        75%{transform: translateX(-60%);}
+        95%{transform: translateX(-60%);}
+        100%{transform: translateX(-80%);}
+    }
+    /* dots */
+    .dots{
+        text-align: center;
+        margin-top: 20px;
+    }
+    .dots span{
+        height: 15px;
+        width: 15px;
+        margin: 0 5px;
+        display: inline-block;
+        border-radius: 50%;
+    }
+    /* mobile responsive */
+    @media (max-width: 600px){
+        .slider{
+            max-width: 100%;
+            height: auto;
+        }
+        .slider figure img{
+            width: 20%;
+            height: auto;
+        }
+        .rectangle{
+            width: 600px;
+            height: 150px;
+            background-color: blue;
+            margin: auto;
+        }
+    }
+    body{
+        background-color: black;
+    }
+    </style>
+    </head>
+    
+    <body>
+    
+        <h1 style="font-family: Arial;font-size: 100px;color: white; background-color: blue; text-align: center;">welcome to my website</h1>
+        <a href="index.html"><button class="btn btn-primary">Home</button></a>
+        <a href="about.html"><button class="btn btn-secondary">About</button></a>
+      <br>  
+      <div class="slider">
+        <figure>
+            <img src="vee1.jpeg" alt="Image 1">
+            <img src="vee2.jpeg" alt="Image 2">
+            <img src="vee3.jpeg" alt="Image 3">
+            <img src="vee4.jpeg" alt="Image 4">
+            <img src="vee5.jpeg" alt="Image 5">
+        </figure>
+        </div>
+        <div class="dots">
+            <span style="background-color: blue;"></span>
+            <span style="background-color: gray;"></span>
+            <span style="background-color: gray;"></span>
+            <span style="background-color: gray;"></span>
+            <span style="background-color: gray;"></span>
+</div>
+         </body>
+        </html>
+        
+
+
